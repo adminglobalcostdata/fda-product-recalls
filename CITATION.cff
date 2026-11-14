@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "FDA Recalls: 88,112 drug, food and device recalls"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 88,112 FDA enforcement reports (product recalls) across drugs, food and medical devices from openFDA: recall number, class, status, recalling company, reason, product description, distribution pattern and key dates. Embedded data, no scraping, pay per record."
+url: "https://apify.com/phonic_lily/fda-product-recalls"
+repository-code: "https://github.com/adminglobalcostdata/fda-product-recalls"
+date-released: 2026-11-14
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - fda

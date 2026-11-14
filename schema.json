@@ -1,0 +1,80 @@
+{
+ "columns": [
+  {
+   "name": "recall_id",
+   "description": "Stable identifier: category plus recall number."
+  },
+  {
+   "name": "recall_number",
+   "description": "FDA recall number."
+  },
+  {
+   "name": "category",
+   "description": "drug, food or device."
+  },
+  {
+   "name": "event_id",
+   "description": "FDA recall event id (one event may cover several products)."
+  },
+  {
+   "name": "status",
+   "description": "Ongoing, Completed or Terminated."
+  },
+  {
+   "name": "classification",
+   "description": "Class I (most serious), II or III."
+  },
+  {
+   "name": "recalling_firm",
+   "description": "Recalling company."
+  },
+  {
+   "name": "city",
+   "description": "City of the recalling firm."
+  },
+  {
+   "name": "state",
+   "description": "State or province, null if absent."
+  },
+  {
+   "name": "country",
+   "description": "Country of the recalling firm."
+  },
+  {
+   "name": "voluntary_mandated",
+   "description": "Voluntary (firm initiated) or FDA mandated."
+  },
+  {
+   "name": "product_description",
+   "description": "Product description, truncated to 1000 characters."
+  },
+  {
+   "name": "product_quantity",
+   "description": "Quantity as stated by the source, truncated to 300 characters."
+  },
+  {
+   "name": "reason_for_recall",
+   "description": "Reason for the recall, truncated to 1000 characters."
+  },
+  {
+   "name": "distribution_pattern",
+   "description": "Distribution pattern, truncated to 500 characters."
+  },
+  {
+   "name": "recall_initiation_date",
+   "description": "Date the recall was initiated, YYYY-MM-DD."
+  },
+  {
+   "name": "center_classification_date",
+   "description": "Date FDA classified the recall, YYYY-MM-DD."
+  },
+  {
+   "name": "report_date",
+   "description": "Date reported by FDA, YYYY-MM-DD."
+  },
+  {
+   "name": "termination_date",
+   "description": "Date the recall was terminated, YYYY-MM-DD, null if not terminated."
+  }
+ ]
+}
